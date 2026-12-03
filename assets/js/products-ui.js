@@ -7,8 +7,6 @@
   const data = window.TAMIL_TRADERS_DATA;
   if (!data) return;
 
-  const currency = data.brand.currencySymbol || "₹";
-
   function createProductCardHTML(product, delayClass) {
     return `
       <article class="product-card reveal ${delayClass || ""}" data-tilt data-product-id="${product.id}">
@@ -43,8 +41,8 @@
           </div>
           <div class="product-card__footer">
             <div>
-              <div class="product-price__retail">${currency}${product.retailPricePerKg} <span style="font-size:0.75rem;font-weight:400;color:var(--color-text-soft)">/ kg</span></div>
-              <div class="product-price__wholesale">Wholesale: ${currency}${product.wholesalePrice25kg.toLocaleString("en-IN")} / ${product.wholesaleUnit}</div>
+              <div class="product-spec__label">Available Packs</div>
+              <div class="product-price__wholesale" style="font-weight:600;color:var(--color-primary);">${product.packSizes.join(" • ")}</div>
             </div>
             <button type="button" class="btn btn--outline-forest btn--sm js-open-product" data-product-id="${product.id}">
               Inspect
@@ -221,9 +219,9 @@
             </td>
             <td>${p.origin}</td>
             <td>${p.aging}</td>
+            <td>${p.grainType}</td>
+            <td>${p.brokenMax}</td>
             <td>${p.packSizes.join(", ")}</td>
-            <td><strong>${currency}${p.retailPricePerKg} / kg</strong></td>
-            <td><strong style="color:var(--color-secondary)">${currency}${p.wholesalePrice25kg.toLocaleString("en-IN")} / ${p.wholesaleUnit}</strong></td>
             <td>
               <a href="wholesale.html?product=${encodeURIComponent(p.name)}#enquiry-form" class="btn btn--outline-forest btn--sm">
                 Enquire
@@ -281,8 +279,9 @@
       }
       if (pricingEl) {
         pricingEl.innerHTML = `
-          <div class="product-price__retail">${currency}${product.retailPricePerKg} <span style="font-size:0.8rem;font-weight:400;color:var(--color-text-soft)">/ kg (Indicative Retail)</span></div>
-          <div class="product-price__wholesale">Wholesale Benchmark: ${currency}${product.wholesalePrice25kg.toLocaleString("en-IN")} per ${product.wholesaleUnit}</div>
+          <div class="product-price__wholesale" style="font-size:0.86rem;color:var(--color-secondary);font-weight:500;">
+            Retail &amp; Wholesale Supply • Call +91 94886 13002 for current harvest availability.
+          </div>
         `;
       }
       if (wholesaleCta) {
