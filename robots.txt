@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://santhosh0110.github.io/TamilTraders/sitemap.xml

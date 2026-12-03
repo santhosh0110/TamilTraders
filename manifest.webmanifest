@@ -1,0 +1,16 @@
+{
+  "name": "TAMIL TRADERS — Pure Quality. Trusted Tradition.",
+  "short_name": "TAMIL TRADERS",
+  "description": "Premium rice wholesale and retail in Ambasamudram, Tirunelveli District, Tamil Nadu. Ponni, Boiled, Raw, Idly, Basmati, Seeraga Samba, Sona Masoori & Matta Rice.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF7EF",
+  "theme_color": "#123D2B",
+  "icons": [
+    {
+      "src": "assets/images/logo-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
