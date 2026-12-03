@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Products — TAMIL TRADERS | Ponni, Seeraga Samba, Basmati, Idly &amp; Matta Rice</title>
+  <meta
+    name="description"
+    content="Explore all eight premium rice varieties from TAMIL TRADERS: Ponni, Boiled, Raw, Idly, Basmati, Seeraga Samba, Sona Masoori, and Matta Rice."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-mark" aria-label="TAMIL TRADERS Home">
+        <span class="brand-mark__emblem" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22V8" />
+            <path d="M12 8C12 4.5 9.5 2 6 2c0 3.5 2.5 6 6 6Z" />
+            <path d="M12 8c0-3.5 2.5-6 6-6 0 3.5-2.5 6-6 6Z" />
+            <path d="M12 14c-3.5 0-6-2.2-6-5.2 3.2 0 5.5 1.8 6 5.2Z" />
+            <path d="M12 14c3.5 0 6-2.2 6-5.2-3.2 0-5.5 1.8-6 5.2Z" />
+          </svg>
+        </span>
+        <span class="brand-mark__text">
+          <span class="brand-mark__name">TAMIL TRADERS</span>
+          <span class="brand-mark__sub">தமிழ் டிரேடர்ஸ்</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="products.html" class="nav-link is-active">Our Products</a>
+        <a href="wholesale.html" class="nav-link">Wholesale</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="wholesale.html#enquiry-form" class="btn btn--gold btn--sm nav-cta-desktop">
+          Trade Enquiry
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+      <a href="index.html" class="mobile-drawer__link"><span>Home</span><span>01</span></a>
+      <a href="about.html" class="mobile-drawer__link"><span>About Us</span><span>02</span></a>
+      <a href="products.html" class="mobile-drawer__link is-active"><span>Our Products</span><span>03</span></a>
+      <a href="wholesale.html" class="mobile-drawer__link"><span>Wholesale</span><span>04</span></a>
+      <a href="contact.html" class="mobile-drawer__link"><span>Contact Us</span><span>05</span></a>
+    </nav>
+    <div class="mobile-drawer__meta">
+      <p style="color: var(--color-accent); letter-spacing: 0.14em; font-size: 0.72rem; text-transform: uppercase;">
+        Pure Quality. Trusted Tradition.
+      </p>
+      <p>Ambasamudram, Tirunelveli • +91 94886 13002 • gmwholesaleandretail@gmail.com</p>
+      <a href="wholesale.html#enquiry-form" class="btn btn--gold">Request Wholesale Quote</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span style="color:var(--color-accent);">Our Products</span>
+        </nav>
+        <h1 class="page-hero__title">Curated Harvest Portfolio</h1>
+        <p class="section-lead section-lead--light">
+          Eight time-honoured South and North Indian rice varieties, aged to maturity and milled to
+          exact culinary specifications for households and bulk trade.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--cream">
+      <div class="container">
+        <!-- Category Filters & Live Search -->
+        <div class="catalogue-controls" role="region" aria-label="Product search and category filters">
+          <div class="search-field">
+            <svg class="search-field__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" />
+            </svg>
+            <input
+              type="search"
+              id="product-search"
+              class="search-field__input"
+              placeholder="Search rice varieties, Tamil names, or origin (e.g. Ponni, Biryani, Thanjavur)..."
+              aria-label="Search rice varieties"
+            />
+            <button type="button" id="search-clear" class="search-field__clear" aria-label="Clear search">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 6 6 18" /><path d="m6 6 12 12" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="filter-pills" id="category-filters" role="group" aria-label="Filter by rice category">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <div class="catalogue-meta">
+          <span id="catalogue-count">Showing 8 of 8 rice varieties</span>
+          <span style="font-size:0.78rem;">Indicative seasonal pricing shown — editable in catalogue config.</span>
+        </div>
+
+        <div class="products-grid" id="catalogue-products-grid">
+          <!-- Populated dynamically by products-ui.js -->
+        </div>
+
+        <div id="catalogue-empty" style="display:none;text-align:center;padding:3rem 1rem;background:var(--color-surface);border:1px solid var(--color-border-cream);border-radius:var(--radius-md);">
+          <h2 class="font-display" style="color:var(--color-primary);font-size:1.5rem;margin-bottom:0.5rem;">No Matching Rice Varieties Found</h2>
+          <p style="color:var(--color-text-soft);margin-bottom:1.25rem;">Try clearing your search keyword or viewing all categories.</p>
+          <button type="button" id="reset-filters-btn" class="btn btn--forest">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Packaging & Dispatch Callout -->
+    <section class="section section--ivory-alt">
+      <div class="container">
+        <div class="wholesale-banner reveal">
+          <div class="wholesale-banner__content">
+            <span class="eyebrow">Retail &amp; Trade Packs</span>
+            <h2 class="section-title section-title--light">Need Custom Weight Packs or Container Pricing?</h2>
+            <p class="section-lead section-lead--light">
+              All eight varieties are packed in food-grade 5 kg and 10 kg retail pouches as well as
+              breathable 25 kg and 50 kg wholesale woven sacks.
+            </p>
+            <div>
+              <a href="wholesale.html#enquiry-form" class="btn btn--gold">Request Wholesale Rate Card</a>
+            </div>
+          </div>
+          <div class="wholesale-banner__media">
+            <img
+              src="assets/images/rice-sack-wholesale.jpg"
+              alt="Woven jute and cotton wholesale rice sacks"
+              loading="lazy"
+              width="720"
+              height="540"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Product Inspection Modal -->
+  <div class="modal-backdrop" id="product-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-product-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close product details">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 6 6 18" /><path d="m6 6 12 12" />
+        </svg>
+      </button>
+      <div class="modal-body">
+        <div class="modal-media">
+          <img id="modal-product-img" src="assets/images/prod-ponni.jpg" alt="Selected rice variety" />
+        </div>
+        <div class="modal-content">
+          <div>
+            <span class="eyebrow eyebrow--dark" id="modal-product-badge">Signature</span>
+            <h3 class="section-title" id="modal-product-title" style="font-size:2rem;margin-top:0.35rem;">Ponni Rice</h3>
+            <p class="font-tamil" id="modal-product-tamil" style="color:var(--color-secondary);font-size:0.95rem;"></p>
+          </div>
+          <p id="modal-product-desc" style="font-size:0.94rem;color:var(--color-text-soft);"></p>
+          <p id="modal-product-culinary" style="font-size:0.88rem;padding:0.75rem;background:var(--color-bg-elevated);border-left:2px solid var(--color-accent);color:var(--color-primary);"></p>
+          <div class="product-card__specs" id="modal-product-specs"></div>
+          <div id="modal-product-pricing"></div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin-top:0.4rem;">
+            <a id="modal-wholesale-cta" href="wholesale.html#enquiry-form" class="btn btn--forest">Request Trade Quote</a>
+            <a href="contact.html" class="btn btn--outline-forest">Retail Store Locator</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-mark">
+            <span class="brand-mark__emblem" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22V8" />
+                <path d="M12 8C12 4.5 9.5 2 6 2c0 3.5 2.5 6 6 6Z" />
+                <path d="M12 8c0-3.5 2.5-6 6-6 0 3.5-2.5 6-6 6Z" />
+                <path d="M12 14c-3.5 0-6-2.2-6-5.2 3.2 0 5.5 1.8 6 5.2Z" />
+                <path d="M12 14c3.5 0 6-2.2 6-5.2-3.2 0-5.5 1.8-6 5.2Z" />
+              </svg>
+            </span>
+            <span class="brand-mark__text">
+              <span class="brand-mark__name">TAMIL TRADERS</span>
+              <span class="brand-mark__sub">தமிழ் டிரேடர்ஸ்</span>
+            </span>
+          </a>
+          <p>Pure Quality. Trusted Tradition. Curating South India’s finest aged harvests for family kitchens and wholesale grain merchants.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Our Products</a></li>
+            <li><a href="wholesale.html">Wholesale Supply</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Signature Rice</h3>
+          <ul class="footer-links">
+            <li><a href="products.html?category=daily-staples">Ponni &amp; Boiled Rice</a></li>
+            <li><a href="products.html?category=heritage-aromatic">Seeraga Samba</a></li>
+            <li><a href="products.html?category=heritage-aromatic">Aged Basmati</a></li>
+            <li><a href="products.html?category=specialty-tiffin">Idly &amp; Raw Rice</a></li>
+            <li><a href="products.html?category=raw-traditional">Sona Masoori &amp; Matta</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Ambasamudram Branches</h3>
+          <ul class="footer-contact-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg>
+              <span><strong>Branch 1:</strong> 37, Main Road, Ambasamudram, Tirunelveli District, TN</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg>
+              <span><strong>Branch 2:</strong> 37G, Thilakarpuram Main Road, Near LIC Building, Ambasamudram, Tirunelveli District, TN</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z" /></svg>
+              <span>+91 94886 13002</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
+              <span>gmwholesaleandretail@gmail.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="footer-year">2026</span> TAMIL TRADERS. All rights reserved.</p>
+        <p class="font-tamil">தூய தரம். நம்பிக்கையான பாரம்பரியம். — Pure Quality. Trusted Tradition.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/products-data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/products-ui.js" defer></script>
+</body>
+</html>
+
